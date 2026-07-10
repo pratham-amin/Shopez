@@ -2,7 +2,7 @@
 
 A modern and clean fashion e-commerce frontend built with pure HTML and CSS. Features a fully responsive layout, product search bar, and multi-page navigation showcasing a real-world online shopping experience.
 
-![Shopez Preview](screenshots/preview.png)
+![Shopez Preview](public/screenshots/preview.png)
 
 ## 🛠️ Built With
 
